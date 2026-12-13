@@ -95,11 +95,13 @@
 }
 
 .service-band--pine .service-desc {
-  color: rgba(244, 239, 230, 0.85);
+  color: rgba(244, 239, 230, 0.92);
+  font-weight: 400;
 }
 
 .service-band--teal .service-desc {
-  color: rgba(244, 239, 230, 0.88);
+  color: rgba(244, 239, 230, 0.92);
+  font-weight: 400;
 }
 
 .service-band--surface .service-desc {
@@ -117,7 +119,7 @@
 
 .service-band--pine .best-for,
 .service-band--teal .best-for {
-  color: rgba(244, 239, 230, 0.78);
+  color: rgba(244, 239, 230, 0.88);
   max-width: 60ch;
   margin-inline: auto;
 }

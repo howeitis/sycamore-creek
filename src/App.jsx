@@ -1,5 +1,6 @@
 import React, { lazy, Suspense } from 'react';
 import { Routes, Route, useLocation } from 'react-router';
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ErrorBoundary from './components/ErrorBoundary';
@@ -56,9 +57,12 @@ function App({ resolved = {} }) {
     const { pathname } = useLocation();
     return (
         <div className="app-container">
+            <a href="#main-content" className="skip-link">
+                Skip to content
+            </a>
             <ScrollToTop />
             <Navbar />
-            <div className="main-content">
+            <main id="main-content" className="main-content">
                 {/* Keyed on the path so a render error on one page does not
                     persist after the visitor navigates away from it. */}
                 <ErrorBoundary key={pathname}>
@@ -80,8 +84,9 @@ function App({ resolved = {} }) {
                         <Route path="*" element={<NotFound />} />
                     </Routes>
                 </ErrorBoundary>
-            </div>
+            </main>
             <Footer />
+            <Analytics />
         </div>
     );
 }

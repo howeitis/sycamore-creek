@@ -1,57 +1,46 @@
 # Sycamore Creek Consulting
-> Boutique talent advisory firm. Washington, D.C.
 
-## About
-Sycamore Creek Consulting is a boutique retained search and talent advisory firm founded and operated by Owen Howe. The firm specializes in sourcing passive talent — candidates who are not actively looking — for high-growth startups and established institutions. Primary markets are Washington, D.C. and New York City.
+> Boutique retained search and talent advisory firm in Washington, D.C. (serving D.C., New York City, and nationwide). Founded and personally led by Owen Howe, specializing in sourcing passive technical and executive talent for cleared, defense, FPGA/hardware, and AI-native engineering teams.
 
-The firm operates on a principal-led model: Owen Howe personally runs every engagement from scoping through offer close. There is no handoff to junior staff.
+## Machine-Readable & Full Context
 
-## Services
+- [Full Site Context (Markdown)](https://sycamorecreekconsulting.com/llms-full.txt): Complete plain-text/Markdown corpus of all pages, services, 7-stage process, track record, FAQs, and all Insights articles in a single file.
+- [Structured Firm Profile (JSON)](https://sycamorecreekconsulting.com/.well-known/firm.json): CORS-enabled JSON metadata for the firm, principal, services, metrics, placements, FAQs, and articles.
+- [Insights RSS Feed](https://sycamorecreekconsulting.com/feed.xml): RSS 2.0 feed of published articles.
+- [XML Sitemap](https://sycamorecreekconsulting.com/sitemap.xml): Complete list of canonical site URLs.
 
-### Retained Search
-End-to-end ownership of critical hires. Includes market mapping, candidate scorecard development, targeted outreach, evaluation, and offer negotiation. Best for senior technical leadership, niche engineering roles, and confidential replacements where the talent pool is small and the stakes are high.
+Every HTML page also has a clean Markdown mirror at `<path>.md` (and `/index.md` for the home page).
 
-### Embedded Recruiting
-Direct integration into the client's team for a defined engagement period. Operates inside client ATS and Slack, attends standups, and functions as an extension of the internal recruiting function without the overhead of a full-time hire. Best for startups scaling rapidly after a funding round.
+## Core Pages
 
-### Strategic Talent Advising
-Advisory on compensation architecture, interview design, employer positioning, and organizational planning for teams in transition. Best for founders losing candidates and leadership navigating AI-driven workforce restructuring.
+- [Home](https://sycamorecreekconsulting.com/) ([Markdown](https://sycamorecreekconsulting.com/index.md)): Overview of Sycamore Creek Consulting, principal-led model, services, track record metrics, and latest insights.
+- [About Owen Howe](https://sycamorecreekconsulting.com/about) ([Markdown](https://sycamorecreekconsulting.com/about.md)): Founder & Principal background, philosophy, and why every engagement is run personally with no handoff to junior staff.
+- [Services](https://sycamorecreekconsulting.com/services) ([Markdown](https://sycamorecreekconsulting.com/services.md)): Retained Search, Embedded Recruiting, and Strategic Talent Advising — scope, deliverables, and ideal client fit.
+- [Process](https://sycamorecreekconsulting.com/process) ([Markdown](https://sycamorecreekconsulting.com/process.md)): Seven-stage retained search methodology — Discovery & Intake, The Scorecard, Market Map, Outreach & Engagement, Evaluation, Offer & Close, and Follow-Through.
+- [Track Record](https://sycamorecreekconsulting.com/track-record) ([Markdown](https://sycamorecreekconsulting.com/track-record.md)): Verified metrics ($50M+ compensation negotiated, 87% offer acceptance rate, 96% searches filled, 58-day average time to fill) and selected placements.
+- [For Candidates](https://sycamorecreekconsulting.com/for-candidates) ([Markdown](https://sycamorecreekconsulting.com/for-candidates.md)): Confidential representation for passive engineers and leaders in cleared/defense, hardware, and AI-native engineering.
+- [FAQ](https://sycamorecreekconsulting.com/faq) ([Markdown](https://sycamorecreekconsulting.com/faq.md)): Answers on retained search vs. contingency, fees, timelines, cleared/defense recruiting, embedded recruiting, and passive sourcing.
+- [Contact](https://sycamorecreekconsulting.com/contact) ([Markdown](https://sycamorecreekconsulting.com/contact.md)): Direct inquiry form and principal contact information.
 
-## Track Record
-- $50M+ in total compensation negotiated for placed candidates
-- 87% offer acceptance rate
-- 96% of retained searches filled
-- 58-day average time to fill
-- Figures reflect completed engagements; client identities withheld for confidentiality
-- Placements include: Senior FPGA Developer, Principal Research Engineer, Senior AI Engineer, VP of Engineering (Major Media Organization), Director of Research (Federal Research Lab), Business Development Lead, Senior Reverse Engineer (Cleared Research Lab), Staff Android Engineer (Global Media Organization), Product Director
+## Insights (Field Notes)
 
-## Process
-Every engagement runs as a partnership through seven stages: (1) Discovery & Intake — understanding the business, team, and success criteria; (2) The Scorecard — a technical and cultural evaluation standard; (3) Market Map — mapping where the right talent is, plus compensation benchmarks and competitor org structures; (4) Outreach & Engagement — discreet, high-touch contact with passive candidates; (5) Evaluation — structured assessment against the scorecard with written write-ups; (6) Offer & Close — negotiation and close management; (7) Follow-Through — onboarding support and handover of market intelligence. Detail: https://sycamorecreekconsulting.com/process
+- [Insights Index](https://sycamorecreekconsulting.com/insights) ([Markdown](https://sycamorecreekconsulting.com/insights.md)): Field notes on hiring scarce technical and executive talent.
+- [Recursive Self-Improvement Is No Longer Theory — and AI Is Crossing Into Top-Expert Dominance](https://sycamorecreekconsulting.com/insights/recursive-self-improvement-top-expert-ai) ([Markdown](https://sycamorecreekconsulting.com/insights/recursive-self-improvement-top-expert-ai.md)): Synthesizing METR, Anthropic (Dec 2026), Google DeepMind (AlphaEvolve), and RAND (Oct 2026) on the dawn of top-expert AI and what it changes for engineering leadership and hiring.
+- [How to Hire Executives](https://sycamorecreekconsulting.com/insights/how-to-hire-executives) ([Markdown](https://sycamorecreekconsulting.com/insights/how-to-hire-executives.md)): Running a VP and C-level search that actually sticks.
+- [How to Hire Product Leaders](https://sycamorecreekconsulting.com/insights/how-to-hire-product-leaders) ([Markdown](https://sycamorecreekconsulting.com/insights/how-to-hire-product-leaders.md)): Recruiting staff PMs, principal designers, and directors of product on judgment, not polish.
+- [Cleared & Defense AI/ML Engineer Salary Guide (DC & Northern Virginia, 2026)](https://sycamorecreekconsulting.com/insights/cleared-defense-ai-engineer-salary-guide-dc) ([Markdown](https://sycamorecreekconsulting.com/insights/cleared-defense-ai-engineer-salary-guide-dc.md)): 2026 base, total compensation, and clearance-level premiums in DC and Northern Virginia.
+- [Retained vs. Contingency vs. Embedded Recruiting](https://sycamorecreekconsulting.com/insights/retained-vs-contingency-vs-embedded-recruiting) ([Markdown](https://sycamorecreekconsulting.com/insights/retained-vs-contingency-vs-embedded-recruiting.md)): Practical comparison and decision framework for choosing a recruiting model.
+- [How to Hire FPGA Engineers](https://sycamorecreekconsulting.com/insights/how-to-hire-fpga-engineers) ([Markdown](https://sycamorecreekconsulting.com/insights/how-to-hire-fpga-engineers.md)): Reaching and evaluating scarce, passive FPGA and hardware engineers.
 
-## For Candidates
-Sycamore Creek maintains a confidential network of exceptional engineers and leaders, particularly in cleared/defense engineering and AI. Candidates work directly with the principal, conversations are confidential, and candidates are represented honestly rather than pushed toward ill-fitting roles. Introductions and referrals: https://sycamorecreekconsulting.com/for-candidates
+## Quick Facts
 
-## Specializations
-- Technical recruiting (FPGA, AI/ML, reverse engineering, mobile, product)
-- Defense and cleared research sector hiring
-- Executive and leadership search
-- Startup team building post-funding
-- LLM-native and AI engineer acquisition
-- Passive candidate sourcing
+- **Principal**: Owen Howe, Founder & Principal (runs every search personally)
+- **Specializations**: Retained executive & technical search, cleared & defense engineering, FPGA/hardware, AI/ML & LLM-native engineering, reverse engineering, embedded recruiting, compensation benchmarking
+- **Track Record**: $50M+ total compensation negotiated; 87% offer acceptance rate; 96% of retained searches filled; 58-day average time to fill
+- **Markets**: Washington, D.C. and New York City — placing nationwide
+- **Email**: {{FIRM_EMAIL}}
+- **LinkedIn**: {{PRINCIPAL_LINKEDIN}}
 
-## Insights
-Field notes on hiring scarce technical talent — compensation benchmarks, recruiting models, and how to reach passive engineers. Index: https://sycamorecreekconsulting.com/insights
-- How to Hire Executives — running a VP and C-level search that sticks: https://sycamorecreekconsulting.com/insights/how-to-hire-executives
-- How to Hire Product Leaders — staff PMs, principal designers, and directors of product: https://sycamorecreekconsulting.com/insights/how-to-hire-product-leaders
-- Cleared & Defense AI/ML Engineer Salary Guide (DC & Northern Virginia, 2026): https://sycamorecreekconsulting.com/insights/cleared-defense-ai-engineer-salary-guide-dc
-- Retained vs. Contingency vs. Embedded Recruiting — which model to use: https://sycamorecreekconsulting.com/insights/retained-vs-contingency-vs-embedded-recruiting
-- How to Hire FPGA Engineers (when almost none of them are looking): https://sycamorecreekconsulting.com/insights/how-to-hire-fpga-engineers
+## Optional
 
-## FAQ
-Common questions on retained search, recruiting fees, timelines, cleared/defense hiring, embedded recruiting, and how the firm works: https://sycamorecreekconsulting.com/faq
-
-## Contact
-- Website: https://sycamorecreekconsulting.com
-- Email: {{FIRM_EMAIL}}
-- LinkedIn: {{PRINCIPAL_LINKEDIN}}
-- Location: Washington, D.C. — serving clients nationwide
+- [Privacy Policy](https://sycamorecreekconsulting.com/privacy) ([Markdown](https://sycamorecreekconsulting.com/privacy.md)): Data collection, analytics, candidate confidentiality, and deletion requests.

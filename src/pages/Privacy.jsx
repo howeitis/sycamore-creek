@@ -5,7 +5,7 @@ import Seo from '../components/Seo';
 import { FIRM } from '../data/firm';
 import CreekLine from '../components/CreekLine';
 
-const EFFECTIVE = 'September 15, 2026';
+const EFFECTIVE = 'December 12, 2026';
 
 const Privacy = () => {
     return (
@@ -41,11 +41,12 @@ const Privacy = () => {
                         we hold that correspondence like any professional would.
                     </p>
                     <p>
-                        <strong>Analytics.</strong> We use Google Analytics 4 to understand which
-                        pages are read and how visitors arrive. It sets cookies and records
-                        approximate location, device and browser type, and the pages you view. IP
-                        addresses are not stored by Google Analytics 4. We do not use advertising
-                        features, remarketing, or cross-site tracking.
+                        <strong>Analytics.</strong> We use Vercel Web Analytics (cookieless) and
+                        Google Analytics 4 to understand which pages are read and how visitors
+                        arrive. Google Analytics 4 sets cookies and records approximate location,
+                        device and browser type, and the pages you view; IP addresses are not stored
+                        by Google Analytics 4. We do not use advertising features, remarketing, or
+                        cross-site tracking.
                     </p>
 
                     <h2>Why we collect it</h2>
@@ -80,7 +81,8 @@ const Privacy = () => {
                             serves the typefaces.
                         </li>
                         <li>
-                            <strong>Vercel</strong> hosts the site and keeps standard server logs.
+                            <strong>Vercel</strong> hosts the site, provides cookieless Web
+                            Analytics, and keeps standard server logs.
                         </li>
                     </ul>
                     <p>

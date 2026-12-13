@@ -109,7 +109,7 @@
 }
 
 .proof-grid--inverse .proof-desc {
-  color: rgba(244, 239, 230, 0.86);
+  color: rgba(244, 239, 230, 0.92);
 }
 
 @media (max-width: 640px) {

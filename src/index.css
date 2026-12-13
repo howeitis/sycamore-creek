@@ -304,6 +304,25 @@ a:focus-visible > .arrow-ring::before {
   }
 }
 
+/* Skip link for keyboard navigation */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 2000;
+  padding: 0.75rem 1.25rem;
+  background: var(--color-pine);
+  color: var(--color-text-inverse);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
 /* Visually hidden, still read by screen readers and crawlers. */
 .sr-only {
   position: absolute;
@@ -371,11 +390,11 @@ a:focus-visible > .arrow-ring::before {
   }
 }
 
-/* Entrance for major text elements */
-h1,
+/* Subtle entrance for hero subhead and pedigree body; h1 stays immediately
+   visible at opacity 1 so above-the-fold headlines never flash pale on load. */
 .hero-subhead,
 .pedigree-body {
-  animation: fadeInUp 0.9s var(--ease) forwards;
+  animation: fadeInUp 0.7s var(--ease) forwards;
 }
 
 /* Respect users who ask for reduced motion. */

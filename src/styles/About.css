@@ -30,10 +30,10 @@
 .about-subhead {
   font-family: var(--font-body);
   font-size: 1.25rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.6;
   max-width: 54ch;
-  color: rgba(244, 239, 230, 0.86);
+  color: rgba(244, 239, 230, 0.92);
 }
 
 /* Founder Section */
@@ -46,7 +46,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4rem;
-  align-items: start;
+  align-items: center;
 }
 
 .founder-image {

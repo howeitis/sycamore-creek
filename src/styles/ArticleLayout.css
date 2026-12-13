@@ -303,4 +303,11 @@
   .article-prose {
     font-size: 1.08rem;
   }
+  .article-cta {
+    padding: 2rem 1.25rem;
+  }
+  .article-cta .btn-inverse {
+    padding: 0.9rem 1.35rem;
+    white-space: nowrap;
+  }
 }

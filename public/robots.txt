@@ -1,5 +1,88 @@
+# Sycamore Creek Consulting — Crawler & AI Agent Policy
+# Machine-readable site summaries:
+#   https://sycamorecreekconsulting.com/llms.txt
+#   https://sycamorecreekconsulting.com/llms-full.txt
+#   https://sycamorecreekconsulting.com/.well-known/firm.json
+
 User-agent: *
 Allow: /
 Disallow: /callback
+Disallow: /api/
+
+# Explicit welcome for AI search, research, and assistant crawlers
+User-agent: GPTBot
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /callback
+Disallow: /api/
+
+User-agent: CCBot
+Allow: /
+Disallow: /callback
+Disallow: /api/
 
 Sitemap: https://sycamorecreekconsulting.com/sitemap.xml

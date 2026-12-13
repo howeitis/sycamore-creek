@@ -41,6 +41,10 @@
         {
           "key": "Cross-Origin-Resource-Policy",
           "value": "same-site"
+        },
+        {
+          "key": "Link",
+          "value": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", </llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/firm.json>; rel=\"alternate\"; type=\"application/json\""
         }
       ]
     },
@@ -71,15 +75,36 @@
       ]
     },
     {
-      "source": "/.well-known/(.*)",
+      "source": "/(llms\\.txt|llms-full\\.txt|.*\\.md)",
       "headers": [
         {
           "key": "Content-Type",
-          "value": "application/json"
+          "value": "text/markdown; charset=utf-8"
         },
         {
           "key": "Access-Control-Allow-Origin",
           "value": "*"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "cross-origin"
         }
       ]
     },

@@ -248,6 +248,85 @@ export function articleSchema(slug) {
     ];
 }
 
+/** Breadcrumb helper for top-level interior pages. */
+const pageBreadcrumb = (name, path) => ({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_ORIGIN}/` },
+        { '@type': 'ListItem', position: 2, name, item: `${SITE_ORIGIN}${path}` },
+    ],
+});
+
+/** HowTo schema for the 7-stage retained search methodology (/process). */
+export const processSchema = [
+    {
+        '@context': 'https://schema.org',
+        '@type': 'HowTo',
+        name: 'How a Retained Search Works at Sycamore Creek Consulting',
+        description:
+            'Seven-stage principal-led retained search methodology — from discovery and scorecard through market mapping, passive outreach, structured evaluation, offer close, and onboarding follow-through.',
+        totalTime: 'P58D',
+        step: [
+            {
+                '@type': 'HowToStep',
+                position: 1,
+                name: 'Discovery & Intake',
+                text: 'Deep alignment on the business context, team dynamics, technical bar, and what success looks like in the first year.',
+            },
+            {
+                '@type': 'HowToStep',
+                position: 2,
+                name: 'The Scorecard',
+                text: 'Define an explicit technical and cultural evaluation standard so every stakeholder evaluates candidates against the same bar.',
+            },
+            {
+                '@type': 'HowToStep',
+                position: 3,
+                name: 'Market Map',
+                text: 'Map where the right passive talent sits, including compensation benchmarks and competitor organizational structures.',
+            },
+            {
+                '@type': 'HowToStep',
+                position: 4,
+                name: 'Outreach & Engagement',
+                text: 'Discreet, high-touch direct outreach by the principal to passive candidates who are not on job boards.',
+            },
+            {
+                '@type': 'HowToStep',
+                position: 5,
+                name: 'Evaluation',
+                text: 'Structured assessment against the scorecard with detailed written candidate write-ups rather than raw résumé forwarding.',
+            },
+            {
+                '@type': 'HowToStep',
+                position: 6,
+                name: 'Offer & Close',
+                text: 'Compensation framing, counter-offer risk management, and close orchestration through signed offer.',
+            },
+            {
+                '@type': 'HowToStep',
+                position: 7,
+                name: 'Follow-Through',
+                text: 'Onboarding support through the critical first weeks and full handover of market intelligence gathered during the search.',
+            },
+        ],
+    },
+    pageBreadcrumb('Process', '/process'),
+];
+
+/** ContactPage schema (/contact). */
+export const contactPageSchema = [
+    {
+        '@context': 'https://schema.org',
+        '@type': 'ContactPage',
+        name: `Contact ${PRINCIPAL.name} | ${BRAND}`,
+        url: `${SITE_ORIGIN}/contact`,
+        mainEntity: { '@id': `${SITE_ORIGIN}/#organization` },
+    },
+    pageBreadcrumb('Contact', '/contact'),
+];
+
 /** CollectionPage schema listing all articles (for the /insights index). */
 export const insightsIndexSchema = {
     '@context': 'https://schema.org',
@@ -281,48 +360,56 @@ const pages = {
         description:
             "Owen Howe, Founder and Principal of Sycamore Creek Consulting — built for the searches others can't close. Boutique talent advisory in Washington, D.C.",
         jsonLdId: 'jsonld-about-person',
-        jsonLd: personSchema,
+        jsonLd: [personSchema, pageBreadcrumb('About', '/about')],
     },
     '/services': {
         title: 'Retained Search, Embedded Recruiting & Talent Advisory | Sycamore Creek',
         description:
             'Retained search, embedded recruiting, and strategic talent advising for high-growth teams. Engagements structured around outcomes, not billable hours.',
         jsonLdId: 'jsonld-services',
-        jsonLd: servicesSchema,
+        jsonLd: [servicesSchema, pageBreadcrumb('Services', '/services')],
     },
     '/process': {
         title: 'How a Retained Search Works, Step by Step | Sycamore Creek',
         description:
             'How a Sycamore Creek retained search works — from discovery and scorecard to market mapping, outreach, evaluation, offer, and follow-through. A partnership, not a transaction.',
+        jsonLdId: 'jsonld-process',
+        jsonLd: processSchema,
     },
     '/track-record': {
         title: 'Placements in Cleared, Defense & AI Hiring — Results | Sycamore Creek',
         description:
             '$50M+ in compensation negotiated. 87% offer acceptance, 96% of searches filled, 58-day average time to fill. Placements across stealth research labs, global media organizations, and high-growth startups in DC and NYC.',
+        jsonLdId: 'jsonld-track-record',
+        jsonLd: pageBreadcrumb('Track Record', '/track-record'),
     },
     '/for-candidates': {
         title: 'Confidential Representation for Cleared & AI Engineers | Sycamore Creek',
         description:
             'For exceptional engineers and leaders in the cleared, defense, and AI-native world. A confidential relationship with a principal who treats candidates as carefully as clients.',
+        jsonLdId: 'jsonld-for-candidates',
+        jsonLd: pageBreadcrumb('For Candidates', '/for-candidates'),
     },
     '/contact': {
         title: 'Contact Owen Howe | Sycamore Creek Consulting',
         description:
             'Start a conversation with Owen Howe. Every engagement begins with a direct conversation with the principal. No pitch decks, no pressure.',
+        jsonLdId: 'jsonld-contact',
+        jsonLd: contactPageSchema,
     },
     '/faq': {
         title: 'Retained Search FAQ — Fees, Timelines, Cleared Hiring | Sycamore Creek',
         description:
             'Answers to common questions about retained search, recruiting fees, timelines, cleared and defense hiring, embedded recruiting, and how Sycamore Creek works.',
         jsonLdId: 'jsonld-faq',
-        jsonLd: faqPageSchema,
+        jsonLd: [faqPageSchema, pageBreadcrumb('FAQ', '/faq')],
     },
     '/insights': {
         title: 'Insights on Technical & Executive Hiring | Sycamore Creek',
         description:
             'Field notes on technical and executive hiring — compensation benchmarks, recruiting models, and how to hire scarce engineering talent in defense, AI, and hardware.',
         jsonLdId: 'jsonld-insights',
-        jsonLd: insightsIndexSchema,
+        jsonLd: [insightsIndexSchema, pageBreadcrumb('Insights', '/insights')],
     },
     '/privacy': {
         title: 'Privacy | Sycamore Creek Consulting',

@@ -49,4 +49,7 @@ export {
     organizationSchema,
     websiteSchema,
 } from './seo/seoData.js';
-export { FIRM } from './data/firm.js';
+export { FIRM, PRINCIPAL } from './data/firm.js';
+export { stats, placements } from './data/placements.js';
+export { faqs } from './data/faqs.js';
+export { insights } from './data/insights.js';

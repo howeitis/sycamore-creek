@@ -36,8 +36,21 @@ export function relatedInsights(slug, count = 2) {
 
 export const insights = [
     {
+        slug: 'recursive-self-improvement-top-expert-ai',
+        title: 'Recursive Self-Improvement Is No Longer Theory — and AI Is Crossing Into Top-Expert Dominance',
+        ogTitle: 'RSI Is No Longer Theory',
+        description:
+            'What METR’s time-horizon data, Anthropic’s December 2026 Risk Report, Google DeepMind’s AlphaEvolve, and RAND’s October 2026 RSI study mean for the dawn of top-expert AI — and for the teams we build.',
+        excerpt:
+            'Recursive self-improvement has moved from a speculative alignment scenario to an empirical engineering reality. Four frontier safety and capability signals show we are at the dawn of AI becoming top-expert dominant in every field — and why most org charts are still hiring for the world that just ended.',
+        category: 'AI & Talent Strategy',
+        date: '2026-12-12',
+        readingTime: '8 min read',
+    },
+    {
         slug: 'how-to-hire-executives',
         title: 'How to Hire Executives: Running a VP and C-Level Search That Actually Sticks',
+        ogTitle: 'How to Hire Executives That Stick',
         description:
             'A practical guide to executive search — hiring a VP of Engineering, General Counsel, or other senior leader: how it differs from every other hire, how to define the role, where the candidates are, and how to evaluate and close them.',
         excerpt:
@@ -49,6 +62,7 @@ export const insights = [
     {
         slug: 'how-to-hire-product-leaders',
         title: 'How to Hire Product Leaders: Staff PMs, Principal Designers, and Directors of Product',
+        ogTitle: 'How to Hire Product Leaders',
         description:
             'A hiring manager’s guide to recruiting senior product talent — staff and principal product managers and designers, and directors of product: how to scope the role, read judgment on a résumé, and evaluate leaders whose main output is decisions, not artifacts.',
         excerpt:
@@ -60,6 +74,7 @@ export const insights = [
     {
         slug: 'cleared-defense-ai-engineer-salary-guide-dc',
         title: 'Cleared & Defense AI/ML Engineer Salary Guide (DC & Northern Virginia, 2026)',
+        ogTitle: 'Cleared & Defense AI Salary Guide (2026)',
         description:
             'What cleared and defense-sector AI, ML, and FPGA engineers actually earn in the DC / Northern Virginia market in 2026 — base, total comp, and the premiums driven by clearance level and scarcity.',
         excerpt:
@@ -71,6 +86,7 @@ export const insights = [
     {
         slug: 'retained-vs-contingency-vs-embedded-recruiting',
         title: 'Retained vs. Contingency vs. Embedded Recruiting: Which Model Should You Use?',
+        ogTitle: 'Retained vs. Contingency vs. Embedded',
         description:
             'A practical comparison of the three ways to buy recruiting help — retained search, contingency recruiting, and embedded recruiting — with a decision framework for which fits which hiring problem.',
         excerpt:
@@ -82,6 +98,7 @@ export const insights = [
     {
         slug: 'how-to-hire-fpga-engineers',
         title: 'How to Hire FPGA Engineers (When Almost None of Them Are Looking)',
+        ogTitle: 'How to Hire FPGA Engineers',
         description:
             'A hiring manager’s guide to recruiting FPGA and hardware engineers: why the talent pool is so thin, how to write a role that lands, where the candidates actually are, and how to evaluate them.',
         excerpt:

@@ -17,6 +17,8 @@
 import { insights } from './data/insights.js';
 
 const articleLoaders = {
+    'recursive-self-improvement-top-expert-ai': () =>
+        import('./pages/insights/RecursiveSelfImprovement.jsx'),
     'cleared-defense-ai-engineer-salary-guide-dc': () =>
         import('./pages/insights/ClearedAiSalaryGuide.jsx'),
     'retained-vs-contingency-vs-embedded-recruiting': () =>

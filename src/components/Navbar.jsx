@@ -89,16 +89,21 @@ const Navbar = () => {
                 </Link>
 
                 <div id="primary-nav" className={`navbar-links ${mobileMenuOpen ? 'active' : ''}`}>
-                    {navLinks.map((link) => (
-                        <Link
-                            key={link.name}
-                            to={link.path}
-                            className={`nav-link ${pathname === link.path ? 'current' : ''} ${link.secondary ? 'nav-link--secondary' : ''}`}
-                            aria-current={pathname === link.path ? 'page' : undefined}
-                        >
-                            {link.name}
-                        </Link>
-                    ))}
+                    {navLinks.map((link) => {
+                        const isCurrent =
+                            pathname === link.path ||
+                            (link.path === '/insights' && pathname.startsWith('/insights/'));
+                        return (
+                            <Link
+                                key={link.name}
+                                to={link.path}
+                                className={`nav-link ${isCurrent ? 'current' : ''} ${link.secondary ? 'nav-link--secondary' : ''}`}
+                                aria-current={pathname === link.path ? 'page' : undefined}
+                            >
+                                {link.name}
+                            </Link>
+                        );
+                    })}
                     <Link
                         to="/contact"
                         className="nav-cta-button"

@@ -44,7 +44,8 @@ const logoUri = `data:image/png;base64,${logoPng.toString('base64')}`;
 const h = (type, style, children) => ({ type, props: { style, children } });
 
 function card(article) {
-    const titleSize = article.title.length > 70 ? 54 : article.title.length > 50 ? 60 : 68;
+    const displayTitle = article.ogTitle || article.title;
+    const titleSize = displayTitle.length > 70 ? 54 : displayTitle.length > 50 ? 60 : 68;
     return h(
         'div',
         {
@@ -90,7 +91,7 @@ function card(article) {
                     marginTop: 24,
                     marginBottom: 24,
                 },
-                article.title,
+                displayTitle,
             ),
             // Bottom: brand + author, over a brass hairline
             h(
